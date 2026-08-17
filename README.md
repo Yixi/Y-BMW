@@ -1,3 +1,5 @@
+
+
 ## Y-BMW
 
 提供了docker镜像可以自行部署，提供登录接口和refresh_token 接口
@@ -26,6 +28,8 @@ https://github.com/Yixi/y-bmw-api/pkgs/container/y-bmw-api
 ### 启动本地服务
 
 `pnpm dev`
+
+默认在 `http://localhost:8808` 启动。
 
 #### 编译打包
 
